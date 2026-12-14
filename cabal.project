@@ -1,0 +1,15 @@
+-- graphos-graph-export depends on graphos-types and graphos-leiden, which are
+-- not on Hackage yet: fetch them from GitHub, pinned to commits. Drop the
+-- stanzas once they are published.
+packages: .
+tests: True
+
+source-repository-package
+  type: git
+  location: https://github.com/jeremiepas/graphos-types.git
+  tag: 7d76c25db8a16160c5e3c7abc2b11b0d3dee4c2c
+
+source-repository-package
+  type: git
+  location: https://github.com/jeremiepas/graphos-leiden.git
+  tag: 41e108171ba8f9d8ee21e1c340cd6d4c4295b5fb
